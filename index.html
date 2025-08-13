@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videogame Store</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: white;
+        }
+
+        header {
+            background-color: #003087;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00aaff;
+        }
+
+        .hero {
+            background: url('https://gmedia.playstation.com/is/image/SIEPDC/ps5-homepage-hero-desktop-01-en-21nov22?$1600px$') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding-left: 50px;
+        }
+
+        .hero h2 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin: 10px 0;
+            max-width: 500px;
+            text-shadow: 1px 1px 4px black;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            background-color: #0070d1;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background-color: #00aaff;
+        }
+
+        .info, .novedades, .servicios, .testimonios, .faq, .productos {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .info h3, .novedades h3, .servicios h3, .testimonios h3, .faq h3, .productos h3 {
+            color: #00aaff;
+            margin-bottom: 10px;
+        }
+
+        .info p, .novedades p, .servicios p, .testimonios p, .faq p {
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        /* Estilos de los productos */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .producto {
+            background-color: #222;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            text-align: center;
+            padding: 15px;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .producto:hover {
+            transform: scale(1.05);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .producto h4 {
+            margin-top: 10px;
+            font-size: 1.2em;
+            color: #00aaff;
+        }
+
+        .producto p {
+            font-size: 0.9em;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #003087;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Videogame Store</h1>
+        <nav>
+            <a href="/contacto.html">Contacto</a>
+            <a href="https://tiendavideogame.netlify.app/">Login y carrito</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Explora nuevos mundos</h2>
+        <p>Sumérgete en la experiencia definitiva de videojuegos con lo mejor en consolas, juegos y accesorios.</p>
+    </section>
+
+    <section class="productos">
+        <h3>Productos Destacados</h3>
+        <div class="producto">
+            <img src="/media/89324_01.webp" alt="PS5">
+            <h4>PlayStation 5</h4>
+            <p>La consola más potente de Sony con gráficos de última generación.</p>
+        </div>
+
+        <div class="producto">
+            <img src="/media/DUALSENSE.jpg" alt="DualSense">
+            <h4>Control DualSense</h4>
+            <p>Experiencia inmersiva con vibración háptica y gatillos adaptativos.</p>
+        </div>
+
+        <div class="producto">
+            <img src="/media/FORBIDEN.jpg" alt="Horizon Forbidden West">
+            <h4>Horizon Forbidden West</h4>
+            <p>Una aventura épica en un mundo abierto impresionante.</p>
+        </div>
+
+        <div class="producto">
+            <img src="/media/RAGNA.jpg" alt="God of War Ragnarok">
+            <h4>God of War Ragnarok</h4>
+            <p>Kratos y Atreus enfrentan su destino en la batalla final.</p>
+        </div>
+
+        
+    </section>
+
+    <section class="info">
+        <h3>Sobre nosotros</h3>
+        <p>En Videogame Store nos apasiona ofrecer lo último en entretenimiento digital. Inspirados en la experiencia de PlayStation, trabajamos para brindar a nuestros clientes las mejores recomendaciones, noticias y análisis de videojuegos. Nuestra misión es conectar a jugadores de todo el mundo con la tecnología y títulos más innovadores del mercado.</p>
+    </section>
+
+    <section class="novedades">
+        <h3>Últimas novedades</h3>
+        <p>📢 Muy pronto estarán disponibles las ediciones especiales de las consolas más esperadas del año, junto con una amplia gama de accesorios y contenido adicional exclusivo para los fans. Mantente atento para no perderte nuestros lanzamientos y eventos especiales.</p>
+    </section>
+
+    <section class="servicios">
+        <h3>Servicios que ofrecemos</h3>
+        <p>En Videogame Store no solo vendemos consolas y videojuegos. También ofrecemos:</p>
+        <ul>
+            <li><strong>Asesoría personalizada:</strong> Ayudamos a elegir los mejores productos según tus preferencias y necesidades.</li>
+            <li><strong>Soporte técnico:</strong> Brindamos asistencia con problemas técnicos y configuración de tu equipo.</li>
+            <li><strong>Entrega a domicilio:</strong> Recibe tus productos en la puerta de tu casa con total comodidad.</li>
+        </ul>
+    </section>
+
+    <section class="testimonios">
+        <h3>Testimonios</h3>
+        <p>Lo que nuestros clientes dicen:</p>
+        <p><em>"Excelente tienda, siempre tienen lo último en videojuegos y consolas. ¡La atención al cliente es de 10!"</em> - Carlos M.</p>
+        <p><em>"Muy satisfecho con mi compra, la entrega fue rápida y todo llegó en perfectas condiciones."</em> - Laura G.</p>
+    </section>
+
+    <section class="faq">
+        <h3>Preguntas Frecuentes</h3>
+        <ul>
+            <li><strong>¿Realizan envíos internacionales?</strong><br>Sí, realizamos envíos a varios países, consulta las condiciones de envío en nuestra sección de contacto.</li>
+            <li><strong>¿Ofrecen garantía en los productos?</strong><br>Todos nuestros productos cuentan con una garantía de al menos 1 año. Para más detalles, revisa las políticas de garantía en nuestro sitio.</li>
+            <li><strong>¿Puedo devolver un producto si no me gusta?</strong><br>¡Por supuesto! Tienes 30 días para hacer una devolución siempre y cuando el producto esté en su empaque original.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2025 Videogame Store - Inspirado en la estética de PlayStation
+    </footer>
+
+</body>
+</html>
